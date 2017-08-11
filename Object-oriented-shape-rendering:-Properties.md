@@ -27,5 +27,7 @@
 * Textbox
   - size: Size of the text, default = 12
 
+***
+
 # Next step:
 ### [Object oriented shape rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering:-Methods)
