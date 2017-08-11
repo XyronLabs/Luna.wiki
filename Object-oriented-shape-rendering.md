@@ -39,4 +39,4 @@ end
 
 * You now have a basic understanding of how **object-oriented shape rendering** works!
 
-[Next step: Object oriented shape rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering:-Properties)
+# [Next step: Object oriented shape rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering:-Properties)
