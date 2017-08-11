@@ -1,7 +1,7 @@
 * This is the next step to simple shape rendering. **Object-oriented shape rendering** lets you use classes and properties to render your shapes. These classes let you do more advanced stuff with your shapes, like setting a texture to it!
 
 * The code for rendering a circle at 100, 100 with radius 20 and using red color in simple shape rendering would look like this:
-```
+```lua
 function setup()
     size(1280, 720, "My first Luna app!")
 end
@@ -15,7 +15,7 @@ end
 ```
 
 * Changing the code to use object-oriented shape rendering would look like this:
-```
+```lua
 local myCircle1
 
 function setup()
