@@ -39,4 +39,4 @@ end
 * **Congratulations!** You now know how to use simple shape rendering in Luna!
 
 
-# [Next step](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering)
+# [Next step: Object oriented shape rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering)
