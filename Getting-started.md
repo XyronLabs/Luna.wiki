@@ -4,7 +4,7 @@
 ***
 
 * Create a file called `main.lua` with this code:
-```
+```lua
 function setup()
     size(1280, 720, "My first Luna app!")
 end
