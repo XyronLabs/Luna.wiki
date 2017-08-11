@@ -7,7 +7,7 @@ Welcome to the Luna wiki!
   1. [Getting started](https://github.com/XyronLabs/Luna/wiki/Getting-started)
   2. [Simple shape rendering](https://github.com/XyronLabs/Luna/wiki/Simple-shape-rendering)
   3. [Object oriented shape rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering)
-  4. [Object oriented shape rendering: Properties (Soon)]()
+  4. [Object oriented shape rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering:-Properties)
   5. [Object oriented shape rendering: Methods (Soon)]()
 
 * ### Spanish (Soon)
