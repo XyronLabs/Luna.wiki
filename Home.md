@@ -8,4 +8,5 @@
   6. [Input](https://github.com/XyronLabs/Luna/wiki/Input)
   7. [Sound](https://github.com/XyronLabs/Luna/wiki/Sound)
 
-* ### Spanish (Soon)
+* ### Spanish
+  1. [Primeros pasos](https://github.com/XyronLabs/Luna/wiki/Primeros-pasos)
