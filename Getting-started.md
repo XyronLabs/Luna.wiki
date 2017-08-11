@@ -29,4 +29,7 @@ end
 
 * **Well done!** You created your very first Luna application!
 
-# [Next step: Simple shape rendering](https://github.com/XyronLabs/Luna/wiki/Simple-shape-rendering)
+***
+
+# Next step:
+### [Simple shape rendering](https://github.com/XyronLabs/Luna/wiki/Simple-shape-rendering)
