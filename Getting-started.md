@@ -1,5 +1,5 @@
 * Get the latest release of Luna from the [Download Page](https://github.com/XyronLabs/Luna/releases)
-* If you use Linux, you can run the `luna` command from anywhere in your terminal, in Windows you have to use `PATH_TO_LUNA_DIR\luna` to run it
+* If you use Linux, you can run the `luna` command from anywhere in your terminal, in Windows you have to use `PATH_TO_LUNA_DIR\luna` to run it (or include it in the PATH variable of your Windows system).
 
 ***
 
