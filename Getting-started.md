@@ -3,6 +3,14 @@
 
 ***
 
+* There are two main functions in Luna: **`setup`**, which runs only once, and **`render`**, which runs every frame until you close the window.
+
+* The first Luna function you need to know is **`size`**. It has three parameters: The width of the window, the height of the window and finally its title. You can only run this function once.
+
+* The second function you must know is **`clear`**. This is a really simple function with no parameters that clears the screen. You should use it every time you want to render a new frame.
+
+***
+
 * Create a file called `main.lua` with this code:
 ```lua
 function setup()
