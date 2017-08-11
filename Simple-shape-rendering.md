@@ -11,7 +11,7 @@
 ***
 
 * Here's an example of what you can do:
-```
+```lua
 function setup()
     size(1280, 720, "My first Luna app!")
 end
