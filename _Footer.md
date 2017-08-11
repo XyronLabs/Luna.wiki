@@ -1,1 +1,0 @@
-# [Next step: Object oriented shape rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering:-Properties)
