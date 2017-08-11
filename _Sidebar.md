@@ -1,4 +1,4 @@
-* English
+## English
   1. [Getting started](https://github.com/XyronLabs/Luna/wiki/Getting-started)
   2. [Simple shape rendering](https://github.com/XyronLabs/Luna/wiki/Simple-shape-rendering)
   3. [Object oriented shape rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering)
@@ -9,5 +9,5 @@
 
 ***
 
-* Español
+## Español
   1. [Primeros pasos](https://github.com/XyronLabs/Luna/wiki/Primeros-pasos)
