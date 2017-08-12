@@ -19,4 +19,5 @@
   - render(): Renders the shape on screen
   - setPos(x, y): Setter for 'x' and 'y' properties, you can use `nil` if you only want to change one.
   - setText(some_text): Setter for 'txt' property.
+  - setColor(color): Setter for 'color' property.
   - setSize(text_size): Setter for 'size' property.
