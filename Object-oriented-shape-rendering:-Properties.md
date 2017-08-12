@@ -14,7 +14,7 @@
 * Textbox
   - x: X position of the shape, default = 0
   - y: Y position of the shape, default = 0
-  - txt: The string of text you want to display, default = ""
+  - text: The string of text you want to display, default = ""
 
 ***
 
@@ -25,6 +25,7 @@
   - texture Path to the texture you want to use, default = nil
 
 * Textbox
+  - color: Color of the text, default = colors.white
   - size: Size of the text, default = 12
 
 ***
