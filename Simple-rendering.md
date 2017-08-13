@@ -1,4 +1,4 @@
-* The easiest way to start drawing shapes in Luna is using **simple rendering** with these functions: `line`, `circ`, `rect`, `text` and `color`
+* The easiest way to start drawing objects in Luna is using **simple rendering** with these functions: `line`, `circ`, `rect`, `text` and `color`
 * Each function need different parameters:
   + line( start_x, start_y, end_x, end_y )
   + circ( position_x, position_y, radius )
@@ -32,7 +32,7 @@ end
 ```
 
 * The result looks like this:
-![Simple shape rendering](https://raw.githubusercontent.com/XyronLabs/xyronlabs.github.io/master/img/Luna/Luna_SimpleShapeRendering_1.png)
+![Simple rendering](https://raw.githubusercontent.com/XyronLabs/xyronlabs.github.io/master/img/Luna/Luna_SimpleShapeRendering_1.png)
 
 ***
 
