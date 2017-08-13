@@ -35,7 +35,7 @@ end
 
 ***
 
-* As you can see, you now have a variable holding your shape, and you can add certain properties to it. Right now it may seem more difficult, but it will become really useful when you want to change or add any new properties to your shape!
+* As you can see, you now have a variable holding your object, and you can add certain properties to it. Right now it may seem more difficult, but it will become really useful when you want to change or add any new properties to your object!
 
 ***
 
