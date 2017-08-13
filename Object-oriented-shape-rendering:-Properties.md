@@ -1,4 +1,4 @@
-#### You can add any property to your shape, but these are needed for each of them:
+#### You can add any property to your object, but these are needed for each of them:
 
 * Rectangle
   - x: X position of the shape, default = 0
@@ -31,4 +31,4 @@
 ***
 
 # Next step:
-### [Object oriented shape rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering:-Methods)
+### [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering:-Methods)
