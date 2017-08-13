@@ -1,19 +1,19 @@
 #### You can add any property to your object, but these are needed for each of them:
 
 * Rectangle
-  - x: X position of the shape, default = 0
-  - y: Y position of the shape, default = 0
+  - x: X position of the object, default = 0
+  - y: Y position of the object, default = 0
   - width: Width of the rectangle, default = 0
   - height: Height of the rectangle, default = 0
 
 * Circle  
-  - x: X position of the shape, default = 0
-  - y: Y position of the shape, default = 0
+  - x: X position of the object, default = 0
+  - y: Y position of the object, default = 0
   - radius: Radius of the circle, default = 0
 
 * Textbox
-  - x: X position of the shape, default = 0
-  - y: Y position of the shape, default = 0
+  - x: X position of the object, default = 0
+  - y: Y position of the object, default = 0
   - text: The string of text you want to display, default = ""
 
 ***
@@ -21,7 +21,7 @@
 #### There are some optional properties you can use:
 
 * Rectangle and Circle
-  - color: Color of the shape, default = colors.white
+  - color: Color of the object, default = colors.white
   - texture Path to the texture you want to use, default = nil
 
 * Textbox
