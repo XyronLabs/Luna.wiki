@@ -32,4 +32,4 @@ end
 ***
 
 # Next step:
-### [Simple shape rendering](https://github.com/XyronLabs/Luna/wiki/Simple-shape-rendering)
+### [Simple rendering](https://github.com/XyronLabs/Luna/wiki/Simple-rendering)
