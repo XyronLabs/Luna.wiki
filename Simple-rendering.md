@@ -41,5 +41,5 @@ end
 ***
 
 # Next steps:
-### [Object oriented rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-shape-rendering)  
+### [Object oriented rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering)  
 ### [Input](https://github.com/XyronLabs/Luna/wiki/Input)
