@@ -1,7 +1,7 @@
-* The easiest way to start drawing objects in Luna is using **simple rendering** with these functions: `line`, `circ`, `rect`, `text` and `color`
+* The easiest way to start drawing objects in Luna is using **simple rendering** with these functions: `line`, `ellipse`, `rect`, `text` and `color`
 * Each function need different parameters:
   + line( start_x, start_y, end_x, end_y )
-  + circ( position_x, position_y, radius )
+  + ellipse( position_x, position_y, x_radius, y_radius )
   + rect( position_x, position_y, width, height )
   + text( string, text_size, position_x, position_y )
   + color( rgba_color )
@@ -22,7 +22,7 @@ function render()
     line(0, 0, 100, 250)
 
     color(colors.red)
-    circ(400, 200, 50)
+    ellipse(400, 200, 50, 50)
 
     color(colors.green)
     rect(800, 50, 160, 90)
@@ -41,5 +41,4 @@ end
 ***
 
 # Next steps:
-### [Object oriented rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering)  
-### [Input](https://github.com/XyronLabs/Luna/wiki/Input)
+### [Object oriented rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering)
