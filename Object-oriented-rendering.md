@@ -1,6 +1,6 @@
-* This is the next step to simple rendering. **Object-oriented rendering** lets you use classes and properties to render your objects. These classes let you do more advanced stuff with your objects, like setting a texture to it!
+* This is the next step to simple rendering. **Object oriented rendering** lets you use classes and properties to render your objects. These classes let you do more advanced stuff with your objects, like setting a texture to it!
 
-* The code for rendering a circle at 100, 100 with radius 20 and using red color in simple rendering would look like this:
+* The code for rendering an ellipse at 100, 100 with radius 20 and using red color in simple rendering would look like this:
 ```lua
 function setup()
     size(1280, 720, "My first Luna app!")
@@ -10,7 +10,7 @@ function render()
     clear()
 
     color(colors.red)
-    circ(100, 100, 20)
+    ellipse(100, 100, 20, 20)
 end
 ```
 
@@ -21,7 +21,7 @@ local myCircle1
 function setup()
     size(1280, 720, "My first Luna app!")
 
-    myCircle1 = circle:new{ x = 100, y = 100, radius = 20, color = colors.red }
+    myCircle1 = ellipseShape:new{ x = 100, y = 100, radius = 20, color = colors.red }
 end
 
 function render()
@@ -39,7 +39,7 @@ end
 
 ***
 
-* **Great!** You now have a basic understanding of how **object-oriented rendering** works!
+* **Great!** You now have a basic understanding of how **object oriented rendering** works!
 
 ***
 
