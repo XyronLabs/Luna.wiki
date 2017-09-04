@@ -1,6 +1,8 @@
 * Common methods
   - render(): Renders the object on screen
   - setPos(x, y): Setter for 'x' and 'y' properties, you can use `nil` if you only want to change one.
+  - setOrigin(x, y): Set the origin point for transformations.
+  - setRotation(angle): Rotate the object on its origin point. angle = [0-360)
   - setColor(color): Setter for 'color' property.
 
 * Rectangle
