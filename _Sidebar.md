@@ -11,6 +11,8 @@
     6. [Input](https://github.com/XyronLabs/Luna/wiki/Input)
     7. [Sound](https://github.com/XyronLabs/Luna/wiki/Sound)
 
+  * [Donation](https://github.com/XyronLabs/Luna/wiki/Donation)
+
 ***
 
 ## Español
@@ -19,3 +21,5 @@
   * [Descargas](https://github.com/XyronLabs/Luna/releases)
   * Tutoriales
     1. [Primeros pasos](https://github.com/XyronLabs/Luna/wiki/Primeros-pasos)
+
+  * [Donación](https://github.com/XyronLabs/Luna/wiki/Donación)
