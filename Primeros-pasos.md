@@ -1,5 +1,6 @@
-* Descarga la última versión de Luna desde [aquí](https://github.com/XyronLabs/Luna/releases)
-* Si utilizas Linux, puedes ejecutar `luna` desde tu terminal en cualquier directorio, en Windows deberás usar `DIRECTORIO_DE_LUNA\luna` para ejecutarlo (o incluirlo al PATH de tu sistema Windows).
+* Descarga Visual Studio Code desde [aquí](https://code.visualstudio.com/)
+* Instala la extension de Luna desde el buscador de VS Code o desde [aquí](https://marketplace.visualstudio.com/items?itemName=ACharLuk.luna-vscode)
+* Abre una carpeta, pulsa F1 y selecciona `Create a Luna project`
 
 ***
 
