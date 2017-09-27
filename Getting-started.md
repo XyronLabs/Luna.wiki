@@ -1,9 +1,11 @@
-* Download Visual Studio Code [here](https://code.visualstudio.com/)
+# Installation
+
+* Download [Visual Studio Code](https://code.visualstudio.com/)
 * Get the Luna extension from VS Code or from [here](https://marketplace.visualstudio.com/items?itemName=ACharLuk.luna-vscode)
 * Open a folder, press F1 and select `Create a Luna project`
 
 
-***
+# Introduction
 
 * There are two main functions in Luna: **`setup`**, which runs only once, and **`render`**, which runs every frame until you close the window.
 
@@ -11,7 +13,7 @@
 
 * The second function you must know is **`clear`**. This is a really simple function with no parameters that clears the screen. You should use it every time you want to render a new frame.
 
-***
+# Start coding!
 
 * Create a file called `main.lua` with this code:
 ```lua
