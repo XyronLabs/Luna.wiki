@@ -1,8 +1,10 @@
+# Instalación
+
 * Descarga Visual Studio Code desde [aquí](https://code.visualstudio.com/)
 * Instala la extension de Luna desde el buscador de VS Code o desde [aquí](https://marketplace.visualstudio.com/items?itemName=ACharLuk.luna-vscode)
 * Abre una carpeta, pulsa F1 y selecciona `Create a Luna project`
 
-***
+# Introducción
 
 * Hay dos funciones principales en Luna: **`setup`**, que se ejecuta una sola vez, y **`render`**, que se ejecuta una vez cada frame.
 
@@ -10,7 +12,7 @@
 
 * La segunda función que necesitas conocer es **`clear`**. Esta función es muy simple, se limita a limpiar la pantalla. Debes usarla cada vez que quieras dibujar un nuevo frame.
 
-***
+# A programar!
 
 * Crea un archivo llamado `main.lua` con el siguiente código:
 ```lua
