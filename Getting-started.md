@@ -26,7 +26,7 @@ function render()
 end
 ```
 
-* Save it, open a terminal in the same folder you saved the file and run Luna
+* Press F12 (Cmd+R in MacOS if F12 doesn't work), this will save the file and run Luna for you with the currently opened file
 * You should see a black window with the dimensions and the title you have set: ![Getting started](https://raw.githubusercontent.com/XyronLabs/xyronlabs.github.io/master/img/Luna/Luna_GettingStarted.png)
 
 ***
