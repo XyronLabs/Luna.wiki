@@ -23,7 +23,7 @@ function render()
 end
 ```
 
-* Guarda el archivo, abre un terminal en el directorio donde has guardado el archivo y ejecuta Luna.
+* Pulsa F12 (Cmd+R en MacOS si F12 no funciona), esto guardará el archivo y ejecutará Luna con el archivo que tienes abierto
 * Deberías ver una ventana negra con las dimensiones y el título escritos en el código: ![Getting started](https://raw.githubusercontent.com/XyronLabs/xyronlabs.github.io/master/img/Luna/Luna_GettingStarted.png)
 
 ***
