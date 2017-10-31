@@ -28,6 +28,8 @@ end
 * Pulsa F12 (Cmd+R en MacOS si F12 no funciona), esto guardará el archivo y ejecutará Luna con el archivo que tienes abierto
 * Deberías ver una ventana negra con las dimensiones y el título escritos en el código: ![Getting started](https://raw.githubusercontent.com/XyronLabs/xyronlabs.github.io/master/img/Luna/Luna_GettingStarted.png)
 
+Note (Windows): Si ves un mensaje que dice que falta MSVCP140.dll, debes instalar esta librería: [Visual C++ Redistributable for Visual Studio 2015 (x86)](https://www.microsoft.com/en-gb/download/details.aspx?id=48145)
+
 ***
 
 * **Bien hecho!** Has creado tu primera aplicación con Luna!
