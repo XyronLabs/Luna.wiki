@@ -33,4 +33,4 @@
 ***
 
 # Next step:
-### [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering:-Methods)
+### [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering-Methods)

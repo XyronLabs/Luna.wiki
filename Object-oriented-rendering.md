@@ -44,4 +44,4 @@ end
 ***
 
 # Next step:
-### [Object oriented rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering:-Properties)
+### [Object oriented rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering-Properties)
