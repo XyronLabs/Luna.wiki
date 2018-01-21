@@ -37,4 +37,4 @@ Nota (Windows): Si ves un mensaje que dice que falta MSVCP140.dll, debes instala
 ***
 
 # Siguiente paso:
-### [Simple shape rendering](https://github.com/XyronLabs/Luna/wiki/Simple-shape-rendering)
+### [Simple shape rendering](https://github.com/XyronLabs/Luna/wiki/Renderizado-simple)
