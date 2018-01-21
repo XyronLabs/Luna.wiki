@@ -6,8 +6,8 @@
     1. [Getting started](https://github.com/XyronLabs/Luna/wiki/Getting-started)
     2. [Simple rendering](https://github.com/XyronLabs/Luna/wiki/Simple-rendering)
     3. [Object oriented rendering](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering)
-    4. [Object oriented rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering:-Properties)
-    5. [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering:-Methods)
+    4. [Object oriented rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering-Properties)
+    5. [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering-Methods)
     6. [Input](https://github.com/XyronLabs/Luna/wiki/Input)
     7. [Sound](https://github.com/XyronLabs/Luna/wiki/Sound)
 
