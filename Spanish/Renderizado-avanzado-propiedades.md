@@ -33,4 +33,4 @@
 ***
 
 # Siguiente paso:
-### [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-métodos)
+### [Renderizado avanzado: Métodos](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-métodos)

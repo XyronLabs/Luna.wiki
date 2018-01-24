@@ -12,3 +12,5 @@
   1. [Primeros pasos](https://github.com/XyronLabs/Luna/wiki/Primeros-pasos)
   2. [Renderizado simple](https://github.com/XyronLabs/Luna/wiki/Renderizado-simple)
   3. [Renderizado avanzado (orientación a objetos)](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado)
+  4. [Renderizado avanzado: Propiedades](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-propiedades)
+  5. [Renderizado avanzado: Métodos](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-métodos)

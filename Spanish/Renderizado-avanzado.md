@@ -43,4 +43,4 @@ end
 ***
 
 # Siguiente paso:
-### [Renderizado avanzado: propiedades](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering-Properties)
+### [Renderizado avanzado: Propiedades](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-propiedades)
