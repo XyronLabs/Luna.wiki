@@ -21,5 +21,7 @@
   * [Descargas](https://github.com/XyronLabs/Luna/releases)
   * Tutoriales
     1. [Primeros pasos](https://github.com/XyronLabs/Luna/wiki/Primeros-pasos)
+    2. [Renderizado simple](https://github.com/XyronLabs/Luna/wiki/Renderizado-simple)
+    3. [Renderizado avanzado](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado)
 
   * [Donación](https://github.com/XyronLabs/Luna/wiki/Donación)
