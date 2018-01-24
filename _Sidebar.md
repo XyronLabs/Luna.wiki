@@ -25,5 +25,7 @@
     3. [Renderizado avanzado](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado)
     4. [Renderizado avanzado: Propiedades](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-propiedades)
     5. [Renderizado avanzado: Métodos](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-métodos)
+    6. [Entrada](https://github.com/XyronLabs/Luna/wiki/Entrada)
+    7. [Sonido](https://github.com/XyronLabs/Luna/wiki/Sonido)
 
   * [Donación](https://github.com/XyronLabs/Luna/wiki/Donación)
