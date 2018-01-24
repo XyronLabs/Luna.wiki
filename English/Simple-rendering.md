@@ -6,7 +6,7 @@
   + text( string, text_size, position_x, position_y )
   + color( rgba_color )
     - You can set colors like this: `color(colors.red)` or `color(0xFF0000FF)`
-    - Some colors are already defined [here](https://github.com/XyronLabs/Luna/blob/master/res/lua/colors.lua)
+    - Some colors are already defined [here](https://github.com/XyronLabs/Luna/blob/master/res/lua/luna/core/colors.lua)
 
 ***
 

@@ -6,7 +6,7 @@
   + text( string, text_size, position_x, position_y )
   + color( rgba_color )
     - Puedes escoger colores así: `color(colors.red)` o `color(0xFF0000FF)`
-    - Algunos colores ya están definidos [aquí](https://github.com/XyronLabs/Luna/blob/master/res/lua/colors.lua)
+    - Algunos colores ya están definidos [aquí](https://github.com/XyronLabs/Luna/blob/master/res/lua/luna/core/colors.lua)
 
 ***
 
