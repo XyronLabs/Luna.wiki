@@ -15,7 +15,7 @@ function input()
 end
 ```
 
-* You can see all the keys that you can use in Luna [here](https://github.com/XyronLabs/Luna/blob/master/res/lua/keys.lua)
+* You can see all the keys that you can use in Luna [here](https://github.com/XyronLabs/Luna/blob/master/res/lua/luna/core/keys.lua)
 
 ## Mouse input
 
@@ -36,7 +36,7 @@ end
 ```
 
 * Mouse keys are handled the same way as the keyboard, you just need to use the `mousekeys` table.
-* You can see all the mouse keys that you can use in Luna [here](https://github.com/XyronLabs/Luna/blob/master/res/lua/mouse.lua)
+* You can see all the mouse keys that you can use in Luna [here](https://github.com/XyronLabs/Luna/blob/master/res/lua/luna/core/mouse.lua)
 
 ***
 
