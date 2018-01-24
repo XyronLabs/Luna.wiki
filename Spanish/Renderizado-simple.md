@@ -41,4 +41,4 @@ end
 ***
 
 # Siguiente paso:
-### [Renderizado con orientación a objetos](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering)
+### [Renderizado avanzado (orientación a objetos)](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado)
