@@ -15,7 +15,7 @@ function input()
 end
 ```
 
-* La lista de todas las teclas que Luna controla está [aquí](https://github.com/XyronLabs/Luna/blob/master/res/lua/luna/core/keys.lua)
+* La lista de todas las teclas que Luna controla está [aquí](https://github.com/XyronLabs/Luna/blob/master/resources/luna/lua/luna/core/keys.lua)
 
 ## Ratón
 
@@ -36,7 +36,7 @@ end
 ```
 
 * Los botones del ratón se controlan de la misma manera que el teclado, debes usar la tabla `mousekeys`.
-* Puedes encontrar todos los botones que puedes usar en Luna [aquí](https://github.com/XyronLabs/Luna/blob/master/res/lua/luna/core/mouse.lua)
+* Puedes encontrar todos los botones que puedes usar en Luna [aquí](https://github.com/XyronLabs/Luna/blob/master/resources/luna/lua/luna/core/mouse.lua)
 
 ***
 
