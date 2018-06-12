@@ -6,7 +6,8 @@
   4. [Object oriented rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering:-Properties)
   5. [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering:-Methods)
   6. [Input](https://github.com/XyronLabs/Luna/wiki/Input)
-  7. [Sound](https://github.com/XyronLabs/Luna/wiki/Sound)
+  7. [Events](https://github.com/XyronLabs/Luna/wiki/Events)
+  8. [Sound](https://github.com/XyronLabs/Luna/wiki/Sound)
 
 * ### Spanish
   1. [Primeros pasos](https://github.com/XyronLabs/Luna/wiki/Primeros-pasos)
