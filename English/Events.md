@@ -1,4 +1,3 @@
-# Events
 - All events are passed to the `input` function as a table, with different properties according to the event
 - You always have the `type` property to check the event type, it can be one of the following:
 

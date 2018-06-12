@@ -1,43 +1,59 @@
 ## Keyboard input
 
-* Right now you should know that there are two main functions in Luna: `setup` and `render`. There is one more function you can use called `input`. The use of this function is optional, as the `input` function gets called right after the `render` function each frame, but you can use it if you want to have cleaner code.
+* Right now you should know that there are two main functions in Luna: `setup` and `render`. There is one more function you can use called `input`. The `input` function gets called when an event is received and handles it, but it is not required for every application
 
-* The objective of the `input` function is to handle keyboard input, it works like this:
+* The objective of the `input` function is to handle keyboard, mouse, joysticks and other inputs, here is an example:
 ```lua
-function input()
-  if keys['Left'] then
-    -- Do something when the left arrow is pressed
-  end
+function input(event)
+  -- First check if the event is a keypress
+  if event.type == events.key.pressed then
 
-    if keys['A'] then
-    -- Do something when the 'a' key is pressed
+    -- Then check what key was pressed
+    if keys[event.key] == 'Left' then
+      -- Do something when the left arrow is pressed
+    end
+
+    if keys[event.key] == 'A' then
+      -- Do something when the 'a' key is pressed
+    end
+
   end
 end
 ```
 
-* You can see all the keys that you can use in Luna [here](https://github.com/XyronLabs/Luna/blob/master/resources/luna/lua/luna/core/keys.lua)
+* You can see all the avaliable keys in Luna [here](https://github.com/XyronLabs/Luna/blob/master/resources/luna/lua/luna/core/keys.lua)
 
 ## Mouse input
 
-* Mouse movement input is handled with two variables: `mouseX` and `mouseY`, which you can use anywhere in your code.
+* You can get information about where the cursor is located, if a mouse button was pressed/released and much more
 
 * This is an example on how you can use it:
 ```lua
 local myCircle
 
-...
+... -- Setup and initialize your circle
 
 
 function render()
-  ...
-  myCircle:setPos(mouseX, mouseY)
+  ... -- Other rendering code may be here
   myCircle:render()
+end
+
+function input()
+  -- First check if the event is a mouse movement
+  if event.type == events.mouse.moved then
+    -- Then get the 'x' and 'y' locations from the event
+    myCircle:setPos(event.x, event.y)
+  end
 end
 ```
 
 * Mouse keys are handled the same way as the keyboard, you just need to use the `mousekeys` table.
-* You can see all the mouse keys that you can use in Luna [here](https://github.com/XyronLabs/Luna/blob/master/resources/luna/lua/luna/core/mouse.lua)
+* You can see all the avaliable mouse keys in Luna [here](https://github.com/XyronLabs/Luna/blob/master/resources/luna/lua/luna/core/mouse.lua)
 
 ***
 
 * **Awesome job!** You now know how to handle input in Luna!
+
+# Next step:
+### [Events](https://github.com/XyronLabs/Luna/wiki/Events)

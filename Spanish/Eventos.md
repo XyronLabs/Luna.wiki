@@ -1,4 +1,3 @@
-# Eventos
 - Todos los eventos se pasan a la función `input` como una tabla, con diferentes propiedades dependiendo del evento
 - Siempre está la propiedad `type` para comprobar el tipo de evento, que puede ser uno de los siguientes:
 
