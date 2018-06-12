@@ -6,7 +6,6 @@
 
 ## Keyboard
 
-### key
 - `key.pressed`: Fires every time a keyboard key is pressed
   + `key`: The keycode of the key pressed as a number, you can use string.char() to convert it to a character
 
@@ -18,20 +17,47 @@
 
 ## Mouse
 - `mouse.button.pressed`:
+  + `button`:
+
 - `mouse.button.released`:
+  + `button`:
+
 - `mouse.moved`:
+  + `x`:
+  + `y`:
+
 - `mouse.scrolled`:
+  + `direction`:
+  + `delta`:
+
 - `mouse.left`:
 - `mouse.entered`:
 
 ## Joystick
 - `joystick.button.pressed`:
+  + `id`:
+  + `button`:
+
 - `joystick.button.released`:
+  + `id`:
+  + `button`:
+
 - `joystick.moved`:
+  + `id`:
+  + `axis`:
+  + `position`:
+
 - `joystick.connected`:
+  + `id`:
+
 - `joystick.disconnected`:
+  + `id`:
 
 ## Other
 - `focus.lost`:
+
 - `focus.gained`:
+
 - `resized`:
+  + `width`:
+  + `height`:
