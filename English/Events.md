@@ -1,8 +1,6 @@
-# This page is still being written, thank you for your patience :)
-
 # Events
 - All events are passed to the `input` function as a table, with different properties according to the event
-- You always have the `type` property to check the event type, it can be one of the following: ``
+- You always have the `type` property to check the event type, it can be one of the following:
 
 ## Keyboard
 
@@ -16,6 +14,7 @@
   + `character`: The character that was typed
 
 ## Mouse
+
 - `mouse.button.pressed`: Triggers when a mouse button is pressed
   + `button`: Which button was pressed
 
@@ -34,6 +33,7 @@
 - `mouse.entered`: Triggers when the mouse enters the window
 
 ## Joystick
+
 - `joystick.button.pressed`:
   + `id`: Identifier of the joystick
   + `button`: Which button was pressed
@@ -54,6 +54,7 @@
   + `id`: Identifier of the joystick
 
 ## Other
+
 - `focus.lost`: Triggers when the window becomes inactive
 
 - `focus.gained`: Triggers when the window becomes active

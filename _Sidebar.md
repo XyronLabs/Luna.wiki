@@ -9,7 +9,8 @@
     4. [Object oriented rendering: Properties](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering-Properties)
     5. [Object oriented rendering: Methods](https://github.com/XyronLabs/Luna/wiki/Object-oriented-rendering-Methods)
     6. [Input](https://github.com/XyronLabs/Luna/wiki/Input)
-    7. [Sound](https://github.com/XyronLabs/Luna/wiki/Sound)
+    7. [Events](https://github.com/XyronLabs/Luna/wiki/Events)
+    8. [Sound](https://github.com/XyronLabs/Luna/wiki/Sound)
 
   * [Donation](https://github.com/XyronLabs/Luna/wiki/Donation)
 
@@ -26,6 +27,7 @@
     4. [Renderizado avanzado: Propiedades](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-propiedades)
     5. [Renderizado avanzado: Métodos](https://github.com/XyronLabs/Luna/wiki/Renderizado-avanzado-métodos)
     6. [Entrada](https://github.com/XyronLabs/Luna/wiki/Entrada)
-    7. [Sonido](https://github.com/XyronLabs/Luna/wiki/Sonido)
+    7. [Eventos](https://github.com/XyronLabs/Luna/wiki/Eventos)
+    8. [Sonido](https://github.com/XyronLabs/Luna/wiki/Sonido)
 
   * [Donación](https://github.com/XyronLabs/Luna/wiki/Donación)
